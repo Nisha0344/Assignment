@@ -1,0 +1,50 @@
+body { margin: 0; font-family: Arial; background: #f4f6f9; }
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: #1f2b45;
+  color: white;
+}
+
+.navbar a { color: white; margin: 0 10px; text-decoration: none; }
+
+.hero {
+  background: linear-gradient(#1f2b45, #2e4a7d);
+  color: white;
+  padding: 80px;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  width: 250px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.auth-box {
+  width: 350px;
+  margin: 80px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+}
+
+button {
+  background: #2e6bd9;
+  color: white;
+  padding: 10px;
+  border: none;
+  width: 100%;
+  cursor: pointer;
+}
